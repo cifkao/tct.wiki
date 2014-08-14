@@ -39,3 +39,5 @@
 * Load the database structure:
 
         ./bin/cake schema create
+
+* Load data from the data directory
