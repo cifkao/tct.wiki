@@ -18,7 +18,7 @@
 
 * Set permissions for app/tmp:
 
-        chmod 777 src/app/tmp/* src/app/tmp/cache/*
+        chmod 777 app/tmp app/tmp/* app/tmp/cache/*
 
 * Create .htaccess and app/webroot/.htaccess:
 
@@ -27,3 +27,14 @@
 
 * Add a `RewriteBase` directive to both .htaccess files if needed
 
+* Create config files and edit them:
+
+        cd tct/src/app/Config
+        cp core.local.php.default core.local.php
+        cp database.php.default database.php
+        cp mail.php.default mail.php
+        cp twitter.php.default twitter.php
+
+* Load the database structure:
+
+        ./bin/cake schema create
