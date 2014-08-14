@@ -1,8 +1,12 @@
-* Install Apache, MySQL and PHP
+## Prerequisities
+* Apache
+* MySQL
+* PHP 5
+* php5-curl
+* php5-imap
 
+## Installation
 * Turn on `mod_rewrite` (e.g. `a2enmod rewrite`)
-
-* Install `php5-imap` module
 
 * Clone the repository:
 
@@ -12,11 +16,9 @@
 
 * In Apache configuration:
     * set tct/src as `DocumentRoot`
-    * set `AllowOverride FileInfo` for the root directory
+    * set `AllowOverride FileInfo` for the root directory (this is needed for mod_rewrite to work)
 
-* `cd tct/src`
-
-* Set permissions for app/tmp:
+* Set permissions for app/tmp by running the following in tct/src:
 
         chmod 777 app/tmp app/tmp/* app/tmp/cache/*
 
@@ -27,9 +29,8 @@
 
 * Add a `RewriteBase` directive to both .htaccess files if needed
 
-* Create config files and edit them:
+* Create config files in app/Config, then edit them:
 
-        cd tct/src/app/Config
         cp core.local.php.default core.local.php
         cp database.php.default database.php
         cp mail.php.default mail.php
