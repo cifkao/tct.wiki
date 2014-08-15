@@ -40,4 +40,4 @@
 
         ./bin/cake schema create
 
-* Load data from the data directory
+* Load database data from the data directory
