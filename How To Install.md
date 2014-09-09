@@ -22,7 +22,7 @@
 
         chmod 777 -R app/tmp
 
-* Create src/.htaccess and src/app/webroot/.htaccess (in src folder):
+* Create src/.htaccess and src/app/webroot/.htaccess run(in src folder):
 
         cp .htaccess.default .htaccess
         cp app/webroot/.htaccess.default app/webroot/.htaccess
