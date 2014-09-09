@@ -35,7 +35,7 @@
         cp mail.php.default mail.php
         cp twitter.php.default twitter.php
 
-* Create database with name you used in database.php config file, if needed
+* Create a database with name you used in database.php config file, if needed
 
 * Load the database structure:
 
