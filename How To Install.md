@@ -1,0 +1,44 @@
+## Prerequisities
+* Apache
+* MySQL
+* PHP 5
+* php5-curl
+* php5-imap
+
+## Installation
+* Turn on `mod_rewrite` (e.g. `a2enmod rewrite`)
+
+* Clone the repository:
+
+        git clone https://github.com/cifkao/tct.git
+        git submodule init
+        git submodule update
+
+* In Apache configuration:
+    * set tct/src as `DocumentRoot`
+    * set `AllowOverride FileInfo` for the root directory (this is needed for mod_rewrite to work)
+
+* Set permissions for app/tmp by running the following in tct/src:
+
+        chmod 777 -R app/tmp
+
+* Create .htaccess and app/webroot/.htaccess:
+
+        cp .htaccess.default .htaccess
+
+* Add a `RewriteBase` directive to both .htaccess files if needed
+
+* Create config files in app/Config, then edit them:
+
+        cp core.local.php.default core.local.php
+        cp database.php.default database.php
+        cp mail.php.default mail.php
+        cp twitter.php.default twitter.php
+
+* Create database with name you used in database.php config file, if needed
+
+* Load the database structure:
+
+        ./bin/cake schema create
+
+* Load database data from the data directory
