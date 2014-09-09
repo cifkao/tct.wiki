@@ -43,3 +43,13 @@
         ./bin/cake schema create
 
 * Load database data from the data directory
+
+* Important scripts:
+  * For fetching new Tweets _and_ submitting them for translation. Replace 'cs' with a comma-separated list of target languages. Note that due to Twitter rate limits, no more than 15 requests can be made per 15 minute window.
+
+          cake twitter pull cs
+
+  * For fetching translations via e-mail.
+
+          cake mail pullTranslations
+
