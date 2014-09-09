@@ -22,10 +22,10 @@
 
         chmod 777 -R app/tmp
 
-* Create src/.htaccess and src/app/webroot/.htaccess:
+* Create src/.htaccess and src/app/webroot/.htaccess (in src folder):
 
         cp .htaccess.default .htaccess
-        cp src/app/webroot/.htaccess.default src/app/webroot/.htaccess
+        cp app/webroot/.htaccess.default app/webroot/.htaccess
 
 * Add a `RewriteBase` directive to both .htaccess files if needed
 
