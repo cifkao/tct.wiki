@@ -18,9 +18,7 @@
     * set tct/src as `DocumentRoot`
     * set `AllowOverride FileInfo` for the root directory (this is needed for mod_rewrite to work)
 
-* Set permissions for app/tmp by running the following in tct/src:
-
-        chmod 777 -R app/tmp
+* Set permissions for src/app/tmp and its subdirectories so that the web server can create and modify files.
 
 * Create src/.htaccess and src/app/webroot/.htaccess run(in src folder):
 
@@ -53,3 +51,4 @@
 
           cake mail pullTranslations
 
+    You will probably want to run these periodically. Make sure that they can create and modify files in the src/app/tmp directory.
