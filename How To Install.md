@@ -51,4 +51,8 @@
 
           cake mail pullTranslations
 
+  * For cleaning up expired data.
+
+          cake cleanup
+
     You will probably want to run these periodically. Make sure that they can create and modify files in the src/app/tmp directory.
