@@ -68,15 +68,3 @@
       ```
 
     You will probably want to run these periodically. Make sure that they can create and modify files in the src/app/tmp directory.
-
-* Other useful scripts:
-  * For dumping various kinds of data:
-
-      ```sh          
-      cake dump tweets
-      cake dump translations
-      cake dump dailyTranslations   # translations from the last 24 hours
-      cake dump parallel en cs      # creates a parallel corpus of all human translations
-                                    # from en to cs
-                                    # (replace with language codes of your choice)
-      ```
