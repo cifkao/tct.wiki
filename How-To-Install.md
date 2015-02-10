@@ -76,6 +76,7 @@
       cake dump tweets
       cake dump translations
       cake dump dailyTranslations   # translations from the last 24 hours
-      cake dump parallel en cs      # dumps all human translations from en to cs
+      cake dump parallel en cs      # dumps a parallel corpus of all human translations
+                                    # from en to cs
                                     # (replace with language codes of your choice)
       ```
