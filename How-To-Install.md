@@ -67,4 +67,10 @@
       cake cleanup
       ```
 
+  * For fetching updated configuration from the Twitter API:
+
+      ```sh
+      cake twitter updateConfiguration
+      ```
+
     You will probably want to run these periodically. Make sure that they can create and modify files in the src/app/tmp directory.
