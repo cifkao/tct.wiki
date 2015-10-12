@@ -11,6 +11,7 @@
 * Clone the repository:
 
         git clone https://github.com/cifkao/tct.git
+        cd tct
         git submodule init
         git submodule update
 
